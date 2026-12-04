@@ -21,5 +21,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/lucasbandeirafre"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:lucas_bandeirafreitas@outlook.com"><img src="./assets/email.svg" width="48" alt="Email" /></a>
+  <a href="https://dev.to/luquitros"><img src="https://skillicons.dev/icons?i=devto" alt="DEV Community" /></a>
+  &nbsp;
+  <a href="mailto:lucasbandeirafre@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
 </p>
