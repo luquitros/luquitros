@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1000&color=1793D1&center=true&vCenter=true&width=600&lines=hi%2C+i%27m+luquitros" alt="hi, i'm luquitros" />
+</p>
+
 ## tech stack
 
 <p align="center">
@@ -15,9 +19,7 @@
 ## find me here
 
 <p align="center">
-  <a href="https://github.com/luquitros"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/lucasbandeirafre"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:SEU-EMAIL@exemplo.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+  <a href="mailto:lucas_bandeirafreitas@outlook.com"><img src="./assets/email.svg" width="48" alt="Email" /></a>
 </p>
